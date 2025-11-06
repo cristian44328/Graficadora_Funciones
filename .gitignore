@@ -1,0 +1,29 @@
+# Gradle
+.gradle/
+build/
+!gradle-wrapper.jar
+
+# Local configuration
+local.properties
+/.idea/
+/.DS_Store
+
+# Android Studio
+.idea/caches
+.idea/libraries
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+
+# Capture and native build
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Others
+*.iml
+*.log
+
+# OS-specific
+Thumbs.db
